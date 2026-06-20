@@ -1,27 +1,36 @@
-# Python
+# ============ Python / Django ============
 __pycache__/
 *.pyc
 *.pyo
-db.sqlite3
+*.pyd
 *.sqlite3
 backend/.env
-backend/media/reports/
+backend/media/reports/*
+!backend/media/reports/.gitkeep
 backend/venv/
 backend/env/
+backend/staticfiles/
 *.log
+*.pot
+*.mo
 
-# React
+# ============ React / Node ============
 frontend/node_modules/
 frontend/.env
-frontend/build/
 frontend/.env.local
+frontend/.env.production.local
+frontend/build/
+frontend/dist/
 
-# IDE
+# ============ IDE ============
 .vscode/
 .idea/
 *.swp
 *.swo
+*.sublime-workspace
+*.sublime-project
 
-# OS
+# ============ OS ============
 .DS_Store
 Thumbs.db
+desktop.ini
